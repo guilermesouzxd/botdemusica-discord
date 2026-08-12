@@ -1,0 +1,10 @@
+# Variáveis de ambiente (senhas e tokens)
+.env
+
+# Arquivos compilados do Maven
+target/
+
+# Configurações do VS Code ou IDEs (opcional, mas recomendado)
+.vscode/
+.idea/
+*.iml

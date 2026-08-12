@@ -1,0 +1,14 @@
+com\botdiscord\Stop.class
+com\botdiscord\music\filamanager.class
+com\botdiscord\Pause.class
+com\botdiscord\music\Musica.class
+com\botdiscord\Botcommand.class
+com\botdiscord\Resume.class
+com\botdiscord\Volume.class
+com\botdiscord\Queue.class
+com\botdiscord\CommandManager.class
+com\botdiscord\Main.class
+com\botdiscord\pingpong.class
+com\botdiscord\Shuffle.class
+com\botdiscord\Remove.class
+com\botdiscord\Skip.class
