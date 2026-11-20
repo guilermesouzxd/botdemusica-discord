@@ -1,4 +1,4 @@
-# 🎵 Discord Music Bot
+# Discord Music Bot
 
 Bot de música para Discord construído em Java, usando JDA 6 (com suporte ao protocolo de criptografia de voz DAVE) e Lavalink para extração e streaming de áudio.
 
